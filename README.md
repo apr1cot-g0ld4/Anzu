@@ -1,5 +1,5 @@
-# Nexarium
-Nexarium is minecraft multi loader
+# Anzu
+Anzu is minecraft multi loader
 
 このmodloaderは、マイクラの様々なバージョンを継続的にサポートします。
 
